@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T14:44:22Z",
+ "run_at": "2026-12-13T05:56:24Z",
  "sources": {
   "lifechurch-messages": {
    "ok": true,
@@ -14,7 +14,7 @@
   "playlist-azc1": {
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 0
   },
   "immch": {
    "ok": true,
@@ -29,7 +29,7 @@
   "dawnfootball": {
    "ok": true,
    "found": 15,
-   "new": 3
+   "new": 1
   },
   "thescoop": {
    "ok": true,
@@ -48,7 +48,7 @@
   },
   "brunch-travel": {
    "ok": true,
-   "found": 20,
+   "found": 19,
    "new": 2
   },
   "brunch-books": {
