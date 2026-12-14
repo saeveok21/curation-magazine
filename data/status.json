@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-13T21:25:46Z",
+ "run_at": "2026-12-14T13:57:24Z",
  "sources": {
   "lifechurch-messages": {
    "ok": true,
@@ -9,32 +9,32 @@
   "craiggroeschel": {
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 0
   },
   "playlist-azc1": {
    "ok": true,
    "found": 14,
-   "new": 2
+   "new": 0
   },
   "immch": {
    "ok": true,
    "found": 15,
-   "new": 2
+   "new": 1
   },
   "dbr": {
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 2
   },
   "dawnfootball": {
    "ok": true,
    "found": 15,
-   "new": 5
+   "new": 3
   },
   "thescoop": {
    "ok": true,
    "found": 20,
-   "new": 3
+   "new": 6
   },
   "brunch-it": {
    "ok": true,
@@ -43,12 +43,12 @@
   },
   "brunch-economy": {
    "ok": true,
-   "found": 18,
+   "found": 19,
    "new": 2
   },
   "brunch-travel": {
    "ok": true,
-   "found": 19,
+   "found": 20,
    "new": 2
   },
   "brunch-books": {
