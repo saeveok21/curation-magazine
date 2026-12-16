@@ -1,10 +1,9 @@
 {
- "run_at": "2026-12-15T11:59:03Z",
+ "run_at": "2026-12-16T05:54:37Z",
  "sources": {
   "lifechurch-messages": {
-   "ok": true,
-   "found": 15,
-   "new": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCoDt562cJaageYU-LYKt4Pw"
   },
   "craiggroeschel": {
    "ok": true,
@@ -12,14 +11,12 @@
    "new": 1
   },
   "playlist-azc1": {
-   "ok": true,
-   "found": 14,
-   "new": 0
+   "ok": false,
+   "error": "재생목록 RSS 404, 대체할 channel_id 없음"
   },
   "immch": {
-   "ok": true,
-   "found": 15,
-   "new": 2
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsw_fTJRil_95o32wOnMF2w"
   },
   "dbr": {
    "ok": true,
@@ -27,34 +24,29 @@
    "new": 0
   },
   "dawnfootball": {
-   "ok": true,
-   "found": 15,
-   "new": 5
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCdh5nloZ9eo5YpZ2DRWwIew"
   },
   "thescoop": {
    "ok": true,
    "found": 20,
-   "new": 5
+   "new": 4
   },
   "brunch-it": {
-   "ok": true,
-   "found": 19,
-   "new": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='brunch.co.kr', port=443): Max retries exceeded with url: /keyword/IT_%ED%8A%B8%EB%A0%8C%EB%93%9C?q=g (Caused by ConnectTimeoutError(<HTTPSConnection(host='brunch.co.kr', port=443) at 0x7cec07a3ed50>, 'Connection to brunch.co.kr timed out. (connect timeout=25)'))"
   },
   "brunch-economy": {
-   "ok": true,
-   "found": 18,
-   "new": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='brunch.co.kr', port=443): Max retries exceeded with url: /keyword/%EC%95%8C%EC%88%98%EB%A1%9D_%EC%A2%8B%EC%9D%80_%EA%B2%BD%EC%A0%9C?q=g (Caused by ConnectTimeoutError(<HTTPSConnection(host='brunch.co.kr', port=443) at 0x7cec07a3f2c0>, 'Connection to brunch.co.kr timed out. "
   },
   "brunch-travel": {
-   "ok": true,
-   "found": 19,
-   "new": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='brunch.co.kr', port=443): Max retries exceeded with url: /keyword/%EC%A7%80%EA%B5%AC%ED%95%9C%EB%B0%94%ED%80%B4_%EC%84%B8%EA%B3%84%EC%97%AC%ED%96%89?q=g (Caused by ConnectTimeoutError(<HTTPSConnection(host='brunch.co.kr', port=443) at 0x7cec07a3f830>, 'Connection to brunch."
   },
   "brunch-books": {
-   "ok": true,
-   "found": 15,
-   "new": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='brunch.co.kr', port=443): Max retries exceeded with url: /keyword/%EC%98%A4%EB%8A%98%EC%9D%80_%EC%9D%B4%EB%9F%B0_%EC%B1%85?q=g (Caused by ConnectTimeoutError(<HTTPSConnection(host='brunch.co.kr', port=443) at 0x7cec07a3fda0>, 'Connection to brunch.co.kr timed out. (connect "
   }
  }
 }
