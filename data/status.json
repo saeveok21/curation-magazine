@@ -1,18 +1,20 @@
 {
- "run_at": "2026-12-17T05:46:13Z",
+ "run_at": "2026-12-17T12:56:22Z",
  "sources": {
   "lifechurch-messages": {
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 1
   },
   "craiggroeschel": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIIdiIO-Y20hRW9niR0CA8A"
+   "ok": true,
+   "found": 15,
+   "new": 0
   },
   "playlist-azc1": {
-   "ok": false,
-   "error": "재생목록 RSS 404, 대체할 channel_id 없음"
+   "ok": true,
+   "found": 14,
+   "new": 1
   },
   "immch": {
    "ok": true,
@@ -27,32 +29,32 @@
   "dawnfootball": {
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 4
   },
   "thescoop": {
    "ok": true,
    "found": 20,
-   "new": 1
+   "new": 3
   },
   "brunch-it": {
    "ok": true,
    "found": 19,
-   "new": 2
+   "new": 0
   },
   "brunch-economy": {
    "ok": true,
    "found": 18,
-   "new": 2
+   "new": 0
   },
   "brunch-travel": {
    "ok": true,
    "found": 20,
-   "new": 2
+   "new": 0
   },
   "brunch-books": {
    "ok": true,
    "found": 20,
-   "new": 2
+   "new": 0
   }
  }
 }
